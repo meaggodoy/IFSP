@@ -59,7 +59,7 @@ void imprimir() {
 		//comeca a percorrer a partir do inicio
 		aux = l.inicio;
 		//enquanto nao chegar no fim
-		while (aux->proximo != NULL) {
+		while (aux != NULL) {
 			//imprimir o dado do noh apontado pelo ponteiro auxiliar
 			printf("\n%d", aux->dado);
 			//vai para o proximo noh
